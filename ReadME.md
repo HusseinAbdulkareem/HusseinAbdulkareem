@@ -65,7 +65,7 @@ I've delivered multi-tenant, high-scale systems end to end, from data modelling 
 
 ---
 
-## 💼 Experience
+##  Experience
 
 <details open>
 <summary><b>Al Rabiaa TV</b> · Frontend & Mobile Developer · <i>Feb 2026 – Jul 2026 · Remote</i></summary>
@@ -100,13 +100,13 @@ I've delivered multi-tenant, high-scale systems end to end, from data modelling 
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏛️ Baghdad Chamber of Commerce ERP
+###  Baghdad Chamber of Commerce ERP
 Trade certificate system for **3M+ traders** covering import and export operations. Bilingual Arabic/English UI with document archiving and automated certificate issuance.
 
 `React` `Redux Toolkit`
@@ -124,7 +124,7 @@ Front-end features for an Iraqi film and media streaming platform serving **1M+ 
 <tr>
 <td width="50%" valign="top">
 
-### 🛍️ Hassa Store
+### Hassa Store
 React Native shopping app for purchases and subscriptions, with **Qi Card, Zain Cash and Tabadul** integrated into checkout.
 
 `React Native` `Payments`
@@ -142,7 +142,7 @@ Multi-tenant school platform for **3,000+ users** with four role-based interface
 <tr>
 <td width="50%" valign="top">
 
-### 🚚 MARS COMPLEX
+###  MARS COMPLEX
 E-commerce and logistics platform with role-based dashboards for admins, traders and drivers.
 
 `Next.js` `React`
@@ -161,7 +161,7 @@ Solar-energy e-commerce storefront with an admin dashboard and multi-vendor trac
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -176,7 +176,7 @@ Solar-energy e-commerce storefront with an admin dashboard and multi-vendor trac
 
 <div align="center">
 
-### 🤝 Let's build something together
+###  Let's build something together
 
 <a href="https://hussein-flax.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-hussein--flax.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="mailto:h.abdulkareem.j@gmail.com"><img src="https://img.shields.io/badge/Email-h.abdulkareem.j%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
