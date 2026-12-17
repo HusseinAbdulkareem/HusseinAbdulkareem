@@ -17,7 +17,7 @@
 
 ---
 
-## 👋 About Me
+##  About Me
 
 Full-Stack Developer with **2+ years** building production web and mobile applications in **React, Next.js, TypeScript, Laravel/PHP, React Native and Node.js**.
 
@@ -34,7 +34,7 @@ I've delivered multi-tenant, high-scale systems end to end, from data modelling 
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
