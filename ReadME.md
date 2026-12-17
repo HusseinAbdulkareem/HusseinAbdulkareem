@@ -132,7 +132,7 @@ React Native shopping app for purchases and subscriptions, with **Qi Card, Zain 
 </td>
 <td width="50%" valign="top">
 
-### 🏫 School Management System
+###  School Management System
 Multi-tenant school platform for **3,000+ users** with four role-based interfaces.
 
 `React` `Multi-tenant`
@@ -150,7 +150,7 @@ E-commerce and logistics platform with role-based dashboards for admins, traders
 </td>
 <td width="50%" valign="top">
 
-### ☀️ Nupader
+###  Nupader
 Solar-energy e-commerce storefront with an admin dashboard and multi-vendor tracking.
 
 `React` `E-commerce`
