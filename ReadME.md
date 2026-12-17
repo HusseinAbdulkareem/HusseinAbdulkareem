@@ -1,130 +1,159 @@
-
-</div>
-
-Full-Stack Developer with over 2 years of experience building multi-tenant web and mobile applications using React, Next.js, and Laravel. Skilled in designing clean, role-based interfaces, integrating local payment gateways, and delivering features end to end from database design to deployment. Comfortable working across the stack and collaborating closely with teams to ship reliable, production-ready products
-
-I focus on delivering secure, scalable, and production-ready digital products with clean user interfaces, strong performance, and reliable frontend architecture.
-
----
-
-<h2 align="center">Technical Skills</h2>
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,nodejs,express,mongodb,git,github,postman" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=220&section=header&text=Hussein%20Abdulkareem&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20React%20%C2%B7%20Next.js%20%C2%B7%20Laravel%20%C2%B7%20React%20Native&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+
+<a href="https://hussein-flax.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+production+web+%26+mobile+apps;Multi-tenant+platforms+%26+role-based+workflows;Payment+integrations%3A+Qi+Card+%C2%B7+Zain+Cash+%C2%B7+Tabadul;From+data+modelling+to+deployment" alt="Typing SVG" />
+</a>
+
 <br/>
-<img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Zustand-18181B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Shadcn%20UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
-<img src="https://img.shields.io/badge/Mantine%20UI-339AF0?style=for-the-badge&logo=mantine&logoColor=white" />
-<img src="https://img.shields.io/badge/Hero%20UI-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
-<img src="https://img.shields.io/badge/REST%20APIs-FF6B35?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Performance%20Optimization-22C55E?style=for-the-badge" />
+
+<a href="https://hussein-flax.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/hussein-abdulkareem-98770337b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:h.abdulkareem.j@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://wa.me/9647741784789"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 
 </div>
 
 ---
 
-<h2 align="center">Professional Experience</h2>
+## 👋 About Me
 
-### The Golden Castle | Frontend Developer
+Full-Stack Developer with **2+ years** building production web and mobile applications in **React, Next.js, TypeScript, Laravel/PHP, React Native and Node.js**.
 
-**April 2025 - March 2026 | Hybrid**
-
-- Architected and developed the Nupader e-commerce web platform and administrative dashboard from scratch.
-- Built the Baghdad Chamber of Commerce ERP system to optimize internal workflows and data handling.
-- Designed and developed a secure citizen-facing service portal to digitize public requests and administrative processes.
-- Engineered a Ministry of Planning electronic voting mobile application using React Native.
-
-### Almarej Engineering Company | Frontend Developer
-
-**October 2025 - January 2026 | Full-Time**
-
-- Architected and developed a secure large-scale Laboratory Management System for the Ministry of Defense.
-- Built internal systems serving the Intelligence Agency and Forensic Evidence Unit.
-- Designed and engineered a Ministry of Industry internal web platform to streamline departmental workflows.
-- Implemented client-side security measures and role-based access controls for sensitive government data.
-
-### Al Rabiaa TV | Full Stack Developer
-
-**March 2026 - July 2026 | Remote**
-
-- Contributed to the development and enhancement of QiTV Web Application and Hassa Store production platforms.
-- Built scalable frontend and backend features, integrated REST APIs, and optimized application performance.
-- Delivered new features, resolved production issues, and improved the overall user experience.
-- Collaborated with cross-functional teams to deliver reliable business-focused digital products.
-
-### Freelance Work | Full-Stack Developer
-
-**December 2024 - Present**
-
-- Built MARS COMPLEX, an e-commerce and logistics platform with a high-performance Next.js storefront and React administration dashboard.
-- Engineered multi-role workflows for administrators, traders, and drivers.
-- Developed product listing pipelines, admin approval flows, CMS features, and delivery tracking interfaces.
-
----
-
-<h2 align="center">Featured Projects</h2>
+I've delivered multi-tenant, high-scale systems end to end, from data modelling to production deployment:
 
 <table>
 <tr>
-<td width="50%">
+<td align="center" width="25%"><h3>3M+</h3><sub>registered traders on an ERP I built the front end for</sub></td>
+<td align="center" width="25%"><h3>1M+</h3><sub>users on a streaming platform I developed features for</sub></td>
+<td align="center" width="25%"><h3>40+</h3><sub>residential compounds on one multi-tenant platform</sub></td>
+<td align="center" width="25%"><h3>3,000+</h3><sub>users on a school management system</sub></td>
+</tr>
+</table>
 
-### Laboratory Management System
+---
 
-Secure large-scale dashboard for the Ministry of Defense, serving the Intelligence Agency and Forensic Evidence Unit.
+## 🛠️ Tech Stack
 
-**Highlights:** React dashboard, analytics, reporting tools, performance optimization, internal security.
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css&perline=8" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,mysql,postgres,mongodb&perline=7" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vercel&perline=5" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Zustand-18181B?style=flat-square" />
+<img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+<img src="https://img.shields.io/badge/Shadcn%20UI-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+<img src="https://img.shields.io/badge/Eloquent%20ORM-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/REST%20APIs-FF6B35?style=flat-square" />
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+
+</div>
+
+---
+
+## 💼 Experience
+
+<details open>
+<summary><b>Al Rabiaa TV</b> · Frontend & Mobile Developer · <i>Feb 2026 – Jul 2026 · Remote</i></summary>
+<br/>
+
+- Built the **Hassa Store** mobile app in React Native, covering purchases, subscriptions and user accounts.
+- Integrated **Qi Card, Zain Cash and Tabadul** payment gateways into checkout and subscriptions.
+- Developed front-end features for **QiTV**, an Iraqi film and media streaming platform serving **1M+ users**.
+
+</details>
+
+<details open>
+<summary><b>The Golden Castle</b> · Frontend Developer · <i>Apr 2025 – Mar 2026 · Remote</i></summary>
+<br/>
+
+- Built the **Baghdad Chamber of Commerce ERP** front end serving **3M+ registered traders**: certificate issuance, document archiving and advanced search in a bilingual Arabic/English UI.
+- Developed a **citizen service portal** with role-based, multi-stage approval workflows.
+- Built the **Nupader** e-commerce platform with multi-vendor tracking.
+- Built an **electronic voting mobile app** in React Native for the Ministry of Planning.
+
+</details>
+
+<details open>
+<summary><b>Freelance</b> · Full-Stack Developer · <i>Dec 2024 – Present · Remote</i></summary>
+<br/>
+
+- Building **MARS COMPLEX**, an e-commerce and logistics platform: Next.js storefront with a React admin dashboard.
+- Multi-role workflows with separate dashboards and access levels for admins, traders and drivers, plus a product listing pipeline and delivery tracking.
+- Built the front end of a **multi-tenant school management platform** serving **3,000+ users**, with four role-based interfaces for records, scheduling, biometric attendance, exams and finance.
+
+</details>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ Baghdad Chamber of Commerce ERP
+Trade certificate system for **3M+ traders** covering import and export operations. Bilingual Arabic/English UI with document archiving and automated certificate issuance.
+
+`React` `Redux Toolkit`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Government ERP System
+### 🎬 QiTV
+Front-end features for an Iraqi film and media streaming platform serving **1M+ users**.
 
-Enterprise Resource Planning system for Baghdad Chamber of Commerce and Ministry of Commerce workflows.
-
-**Highlights:** Document archiving, user management, certificate issuance, bilingual Arabic/English UI.
+`React` `REST APIs`
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Internal Reporting Dashboard
+### 🛍️ Hassa Store
+React Native shopping app for purchases and subscriptions, with **Qi Card, Zain Cash and Tabadul** integrated into checkout.
 
-Internal reporting platform for the Ministry of Industry to streamline workflow tracking and department data management.
-
-**Highlights:** Dynamic tables, custom filters, statistics navigation, scalable UI architecture.
+`React Native` `Payments`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### QiTV Web Application
+### 🏫 School Management System
+Multi-tenant school platform for **3,000+ users** with four role-based interfaces.
 
-Large-scale media streaming platform focused on production-ready features and smooth content browsing.
-
-**Highlights:** API integrations, performance improvements, feature delivery, usability enhancements.
+`React` `Multi-tenant`
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Hassa Store
+### 🚚 MARS COMPLEX
+E-commerce and logistics platform with role-based dashboards for admins, traders and drivers.
 
-Production e-commerce platform with product catalog, purchasing flows, account features, and payment integrations.
-
-**Highlights:** Qi Card, Zain Cash, Tabadul, REST APIs, performance optimization.
+`Next.js` `React`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Nupader Company Platform
+### ☀️ Nupader
+Solar-energy e-commerce storefront with an admin dashboard and multi-vendor tracking.
 
-Integrated solar-energy e-commerce storefront with an advanced administrative dashboard.
-
-**Highlights:** Product catalog management, ordering flows, tracking interfaces, multi-vendor monitoring.
+`React` `E-commerce`
 
 </td>
 </tr>
@@ -132,20 +161,26 @@ Integrated solar-energy e-commerce storefront with an advanced administrative da
 
 ---
 
-<h2 align="center">Connect</h2>
+## 📊 GitHub Stats
 
 <div align="center">
 
-[![Phone](https://img.shields.io/badge/Phone-%2B964%207741784789-22C55E?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+9647741784789)
-[![Email](https://img.shields.io/badge/Email-h.abdulkareem.j%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:h.abdulkareem.j@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-hussein--flax.vercel.app-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://hussein-flax.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hussein%20Abdulkareem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussein-abdulkareem-98770337b/)
-[![GitHub](https://img.shields.io/badge/GitHub-HusseinAbdulkareem-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HusseinAbdulkareem)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=HusseinAbdulkareem&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HusseinAbdulkareem&layout=compact&hide_border=true&theme=tokyonight" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=HusseinAbdulkareem&hide_border=true&theme=tokyonight" />
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+
+### 🤝 Let's build something together
+
+<a href="https://hussein-flax.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-hussein--flax.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="mailto:h.abdulkareem.j@gmail.com"><img src="https://img.shields.io/badge/Email-h.abdulkareem.j%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" />
+
 </div>
